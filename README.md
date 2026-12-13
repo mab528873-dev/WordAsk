@@ -6,6 +6,8 @@ WordAsk 是用 **C# / Windows Forms** 编写的 Windows 托盘助手。它通过
 
 可以用它润色段落、翻译、接着上一轮追问，也可以让 Codex 读取项目资料、比较文档或生成新文件。其他支持 Windows UI Automation 的编辑器可通过选区和剪贴板使用部分功能。
 
+WordAsk 是独立项目，未由 Microsoft 或 OpenAI 官方发布。
+
 ## 第一次使用
 
 ### 准备运行环境
@@ -87,7 +89,4 @@ codex.cmd app-server --help
 
 ## 作者
 
-- **[mab528873-dev](https://github.com/mab528873-dev)** · 项目发起、需求设计与实际使用反馈
-- **OpenAI Codex** · 协作开发、测试与文档整理
-
-WordAsk 是独立项目，未由 Microsoft 或 OpenAI 官方发布。
+[mab528873-dev](https://github.com/mab528873-dev) · OpenAI Codex
