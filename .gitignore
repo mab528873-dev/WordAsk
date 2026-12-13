@@ -1,0 +1,22 @@
+# Local build products and packages
+*.exe
+*.pdb
+*.zip
+*.log
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+
+# Local settings and test data
+settings.ini
+.env
+.env.*
+.codex/
+Test-*/
+ExportTest-*/
+~$*
+Thumbs.db
+Desktop.ini
